@@ -32,6 +32,8 @@ Door person clicks on the link and sees the following:
 
 ### Implementation Details
 
+- Use [Stripity](https://hexdocs.pm/stripity_stripe/Stripe.html) for Stripe integration 
+- Create POS Location table and where each location relates to a Jump account (ignore current pos_location table and create a different one)
+- Create tables to store payment links which map to events for a particular account, brand, etc. Design TBD.
 
 
-- 
