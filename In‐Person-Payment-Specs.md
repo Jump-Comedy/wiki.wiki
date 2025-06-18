@@ -18,6 +18,8 @@ Since organizers often hire people to run the door, we can't have the person run
 
 ### Door Experience
 
+[Here is a visual of the below](https://claude.ai/public/artifacts/83073230-f36b-42c1-846c-7759eda81b67)
+
 Door person clicks on the link and sees the following:
 - List of events that they can choose to sell (based on how the link is configured)
 - If there are multiple shows in the event, picks the shows (note the plural) that you can sell at the door
