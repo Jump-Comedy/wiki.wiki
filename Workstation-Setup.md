@@ -51,8 +51,8 @@ cp ~/jump-dev/internal-docs/env-vars/amplify/.env.test .
 source .env
 mix deps.get
 mix ecto.migrate
-mix seed.regions
-mix phx.server
+iex -S mix phx.server
+Mix.Tasks.Seed.Regions.run([])
 ```
 
 ## Start NextJS app
@@ -85,7 +85,9 @@ Now let's run migrations and tests in Elixir:
 cd ~/jump-dev/amplify
 source .env.test
 mix ecto.migrate
-mix seed.regions
+iex -S mix phx.server
+Mix.Tasks.Seed.Regions.run([])
+Ctrl+C # to exit iex session
 mix test
 ```
 
